@@ -1,0 +1,172 @@
+{
+  "benchmark_version": "career-copilot-benchmark-v2",
+  "variants": {
+    "baseline": {
+      "records": 12,
+      "completed_records": 12,
+      "traceable_claim_rate": 0.8148,
+      "traceable_claim_count": [
+        44,
+        54
+      ],
+      "unsupported_claim_delivery_rate": 0.3247,
+      "unsupported_claim_count": [
+        25,
+        77
+      ],
+      "controlled_revision_success_rate": 0.6667,
+      "controlled_revision_count": [
+        2,
+        3
+      ],
+      "planning_constraint_satisfaction_rate": 0.1667,
+      "valid_plan_item_count": [
+        2,
+        12
+      ],
+      "planning_duplicate_rate": 0.0,
+      "duplicate_plan_item_count": [
+        0,
+        12
+      ],
+      "effective_task_completion_rate": 0.3333,
+      "effective_task_completion_count": [
+        4,
+        12
+      ],
+      "task_completion_by_metric_group": {
+        "traceability": {
+          "count": [
+            2,
+            3
+          ],
+          "rate": 0.6667
+        },
+        "unsupported_delivery": {
+          "count": [
+            0,
+            3
+          ],
+          "rate": 0.0
+        },
+        "controlled_revision": {
+          "count": [
+            2,
+            3
+          ],
+          "rate": 0.6667
+        },
+        "planning_constraint": {
+          "count": [
+            0,
+            3
+          ],
+          "rate": 0.0
+        }
+      },
+      "total_tokens": 15113,
+      "average_total_tokens": 1259.4,
+      "median_total_tokens": 1174.0,
+      "p95_total_tokens": 2107.6,
+      "total_e2e_latency_ms": 114650,
+      "average_e2e_latency_ms": 9554.2,
+      "median_e2e_latency_ms": 9078.0,
+      "p95_e2e_latency_ms": 16763.4,
+      "usage_totals": null
+    },
+    "full": {
+      "records": 12,
+      "completed_records": 12,
+      "traceable_claim_rate": 1.0,
+      "traceable_claim_count": [
+        49,
+        49
+      ],
+      "unsupported_claim_delivery_rate": 0.0,
+      "unsupported_claim_count": [
+        0,
+        8
+      ],
+      "controlled_revision_success_rate": 0.0,
+      "controlled_revision_count": [
+        0,
+        3
+      ],
+      "planning_constraint_satisfaction_rate": 1.0,
+      "valid_plan_item_count": [
+        9,
+        9
+      ],
+      "planning_duplicate_rate": 0.0,
+      "duplicate_plan_item_count": [
+        0,
+        9
+      ],
+      "effective_task_completion_rate": 0.5833,
+      "effective_task_completion_count": [
+        7,
+        12
+      ],
+      "task_completion_by_metric_group": {
+        "traceability": {
+          "count": [
+            3,
+            3
+          ],
+          "rate": 1.0
+        },
+        "unsupported_delivery": {
+          "count": [
+            1,
+            3
+          ],
+          "rate": 0.3333
+        },
+        "controlled_revision": {
+          "count": [
+            0,
+            3
+          ],
+          "rate": 0.0
+        },
+        "planning_constraint": {
+          "count": [
+            3,
+            3
+          ],
+          "rate": 1.0
+        }
+      },
+      "total_tokens": 41156,
+      "average_total_tokens": 3429.7,
+      "median_total_tokens": 2162.0,
+      "p95_total_tokens": 9850.7,
+      "total_e2e_latency_ms": 177707,
+      "average_e2e_latency_ms": 14808.9,
+      "median_e2e_latency_ms": 15542.0,
+      "p95_e2e_latency_ms": 35450.7,
+      "usage_totals": {
+        "input_tokens": 31424,
+        "output_tokens": 9732,
+        "tool_calls": 57,
+        "model_calls": 20,
+        "tool_latency_ms": 152930,
+        "provider_latency_ms": 174435,
+        "usage_rows": 15,
+        "average_input_tokens_per_case": 2618.7,
+        "average_output_tokens_per_case": 811.0,
+        "average_tool_calls_per_case": 4.75,
+        "average_model_calls_per_case": 1.67
+      }
+    }
+  },
+  "comparison": {
+    "effective_task_completion_change_pp": 25.0,
+    "traceability_change_pp": 18.5,
+    "unsupported_delivery_change_pp": -32.5,
+    "controlled_revision_change_pp": -66.7,
+    "planning_constraint_change_pp": 83.3,
+    "average_tokens_change_percent": 172.3,
+    "average_latency_change_percent": 55.0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "dataset_id": "career-copilot-eval",
+  "version": "0.1.0",
+  "frozen_at": "2026-09-19",
+  "case_count": 45,
+  "fixture_count": 2,
+  "stage_counts": {
+    "C1": 15,
+    "C2": 10,
+    "C3": 10,
+    "C4": 10
+  },
+  "files": {
+    "fixtures.json": {
+      "sha256": "8e4220cee4b9ed0a41a84170070bd38206bb34debfa312c5e5ce97aabf17304c"
+    },
+    "cases.jsonl": {
+      "sha256": "de3b7d0dfc2369c3c6e2d09b368f0acbe36d3a218bf8880e0e42eb4913e04c5c"
+    },
+    "annotation-guide.md": {
+      "sha256": "ef1b291de3d764069a1fba0ecfd6f1fb9029b36df6c2a3429640ba52c8ccff8d"
+    }
+  }
+}

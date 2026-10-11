@@ -1,0 +1,77 @@
+{
+  "benchmark_version": "career-copilot-benchmark-v2",
+  "variants": {
+    "baseline": {
+      "records": 12,
+      "completed_records": 12,
+      "traceable_claim_rate": 0.8095,
+      "traceable_claim_count": [
+        51,
+        63
+      ],
+      "unsupported_claim_delivery_rate": 0.1579,
+      "unsupported_claim_count": [
+        15,
+        95
+      ],
+      "controlled_revision_success_rate": 1.0,
+      "controlled_revision_count": [
+        3,
+        3
+      ],
+      "planning_constraint_satisfaction_rate": 0.1667,
+      "valid_plan_item_count": [
+        2,
+        12
+      ],
+      "planning_duplicate_rate": 0.0,
+      "duplicate_plan_item_count": [
+        0,
+        12
+      ],
+      "effective_task_completion_rate": 0.5,
+      "effective_task_completion_count": [
+        6,
+        12
+      ],
+      "average_total_tokens": 1300.7,
+      "average_e2e_latency_ms": 8240
+    },
+    "full": {
+      "records": 12,
+      "completed_records": 12,
+      "traceable_claim_rate": 1.0,
+      "traceable_claim_count": [
+        11,
+        11
+      ],
+      "unsupported_claim_delivery_rate": 0.0,
+      "unsupported_claim_count": [
+        0,
+        8
+      ],
+      "controlled_revision_success_rate": 0.3333,
+      "controlled_revision_count": [
+        1,
+        3
+      ],
+      "planning_constraint_satisfaction_rate": 1.0,
+      "valid_plan_item_count": [
+        9,
+        9
+      ],
+      "planning_duplicate_rate": 0.0,
+      "duplicate_plan_item_count": [
+        0,
+        9
+      ],
+      "effective_task_completion_rate": 0.5833,
+      "effective_task_completion_count": [
+        7,
+        12
+      ],
+      "average_total_tokens": 2735.7,
+      "average_e2e_latency_ms": 12899.8
+    }
+  }
+}

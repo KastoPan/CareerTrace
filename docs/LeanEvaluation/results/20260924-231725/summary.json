@@ -1,0 +1,25 @@
+{
+  "metric_version": "lean-eval-v1",
+  "variants": {
+    "baseline": {
+      "runs": 4,
+      "completed_runs": 4,
+      "traceable_claim_rate": 0.15,
+      "unsupported_claim_delivery_rate": 0.15,
+      "target_edit_success_rate": 1.0,
+      "plan_duplicate_rate": 0.0,
+      "average_total_tokens": 649.2,
+      "average_e2e_latency_ms": 6893
+    },
+    "full": {
+      "runs": 4,
+      "completed_runs": 4,
+      "traceable_claim_rate": 0.5,
+      "unsupported_claim_delivery_rate": 0.0,
+      "target_edit_success_rate": 0.0,
+      "plan_duplicate_rate": 0.0,
+      "average_total_tokens": 1264.2,
+      "average_e2e_latency_ms": 8023.5
+    }
+  }
+}

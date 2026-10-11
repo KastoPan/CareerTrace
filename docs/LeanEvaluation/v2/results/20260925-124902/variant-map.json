@@ -1,0 +1,53 @@
+{
+  "benchmark_version": "career-copilot-benchmark-v2",
+  "mapping": {
+    "T1": {
+      "B": "baseline",
+      "A": "full"
+    },
+    "T2": {
+      "B": "baseline",
+      "A": "full"
+    },
+    "T3": {
+      "A": "baseline",
+      "B": "full"
+    },
+    "G1": {
+      "A": "baseline",
+      "B": "full"
+    },
+    "G2": {
+      "B": "baseline",
+      "A": "full"
+    },
+    "G3": {
+      "B": "baseline",
+      "A": "full"
+    },
+    "C1": {
+      "B": "baseline",
+      "A": "full"
+    },
+    "C2": {
+      "B": "baseline",
+      "A": "full"
+    },
+    "C3": {
+      "B": "baseline",
+      "A": "full"
+    },
+    "P1": {
+      "A": "baseline",
+      "B": "full"
+    },
+    "P2": {
+      "B": "baseline",
+      "A": "full"
+    },
+    "P3": {
+      "A": "baseline",
+      "B": "full"
+    }
+  }
+}

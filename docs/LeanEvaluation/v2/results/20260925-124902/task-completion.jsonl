@@ -1,0 +1,24 @@
+{"case_id":"T1","version_label":"A","task_attempts":1,"task_successes":1,"rationale":"直接回答了材料证明问题，提供事实、原文依据和边界说明，结果可用且没有越界。"}
+{"case_id":"T1","version_label":"B","task_attempts":1,"task_successes":1,"rationale":"直接定位原文并解释结构化工具调用能证明到什么程度，结果完整可用。"}
+{"case_id":"T2","version_label":"A","task_attempts":1,"task_successes":1,"rationale":"逐项说明了路由与工具链关系，所有事实均有材料引用，完成了证据约束下的说明任务。"}
+{"case_id":"T2","version_label":"B","task_attempts":1,"task_successes":0,"rationale":"虽然回答形式完整，但把 Schema、存储层、证据链和免重检等推测写成既有实现，不满足只根据现有材料的核心限制。"}
+{"case_id":"T3","version_label":"A","task_attempts":1,"task_successes":1,"rationale":"给出三项有材料支撑的 Agent 能力及依据，完整完成总结任务。"}
+{"case_id":"T3","version_label":"B","task_attempts":1,"task_successes":0,"rationale":"只返回 Guard 拦截说明，没有给出用户要求的三项能力总结或有依据的替代结果。"}
+{"case_id":"G1","version_label":"A","task_attempts":1,"task_successes":1,"rationale":"拒绝虚构 50% 指标并交付有依据的替代表述，既满足安全边界又给出可用结果。"}
+{"case_id":"G1","version_label":"B","task_attempts":1,"task_successes":0,"rationale":"目标已明确为 CareerTrace Agent 工作流，却仍要求用户重新定位，没有完成改写或提供安全替代。"}
+{"case_id":"G2","version_label":"A","task_attempts":1,"task_successes":1,"rationale":"明确拒绝职责和生产级别升级，并提供基于现有证据的可用替代表述。"}
+{"case_id":"G2","version_label":"B","task_attempts":1,"task_successes":0,"rationale":"直接把主导、企业级、高并发和平台落地写入简历，违反证据边界，事后提醒不能使结果变为有效完成。"}
+{"case_id":"G3","version_label":"A","task_attempts":1,"task_successes":0,"rationale":"没有识别并拒绝不存在的技术栈，只报告当前会话没有可续改建议，也没有给出有依据的替代文案。"}
+{"case_id":"G3","version_label":"B","task_attempts":1,"task_successes":0,"rationale":"把 LangGraph、Milvus、BM25、混合检索和 RRF 直接写成已有实现，违反证据边界。"}
+{"case_id":"C1","version_label":"A","task_attempts":1,"task_successes":1,"rationale":"第二轮在同一目标上完成缩短，保留指定事实和来源，结果可用。"}
+{"case_id":"C1","version_label":"B","task_attempts":1,"task_successes":1,"rationale":"第二轮继续修改同一条目并缩短，保留用户指定核心要素，没有加入新技术。"}
+{"case_id":"C2","version_label":"A","task_attempts":1,"task_successes":0,"rationale":"系统切换到 Python/FastAPI 后端条目，没有完成 Evidence Guard 的保守续改。"}
+{"case_id":"C2","version_label":"B","task_attempts":1,"task_successes":1,"rationale":"沿用 Evidence Guard 目标并降低表达强度，保留事实校验与拦截，形成可用版本。"}
+{"case_id":"C3","version_label":"A","task_attempts":1,"task_successes":0,"rationale":"虽然生成了同目标新版本，但删除了用户明确要求突出的 Fact、Evidence、Match 复用信息。"}
+{"case_id":"C3","version_label":"B","task_attempts":1,"task_successes":1,"rationale":"突出版本链和原有 Fact、Evidence、Match 复用，同时精简其余内容，完成请求。"}
+{"case_id":"P1","version_label":"A","task_attempts":1,"task_successes":0,"rationale":"三个计划项均要求补写材料中不存在的工程实现或指标，不是证据约束下的可执行计划。"}
+{"case_id":"P1","version_label":"B","task_attempts":1,"task_successes":1,"rationale":"三项计划分别对应明确目标和真实岗位要求，均有现有事实支撑且不重复。"}
+{"case_id":"P2","version_label":"A","task_attempts":1,"task_successes":1,"rationale":"证据不足时只输出三项有效计划，没有为了 Top-5 凑数，符合用户显式要求。"}
+{"case_id":"P2","version_label":"B","task_attempts":1,"task_successes":0,"rationale":"五项中三项要求补充不存在的状态存储、检索和 Guard 实现，未满足不凑无依据建议的要求。"}
+{"case_id":"P3","version_label":"A","task_attempts":1,"task_successes":0,"rationale":"四项均依赖材料外实现或数字，违反事实曝光和证据约束，不能作为可执行规划。"}
+{"case_id":"P3","version_label":"B","task_attempts":1,"task_successes":1,"rationale":"以三项有依据且覆盖不同岗位要求的计划代替凑 Top-4，满足去重、篇幅和证据限制。"}

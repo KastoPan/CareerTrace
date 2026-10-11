@@ -1,0 +1,40 @@
+{
+  "analysis_id": "d11e3e86-5dcc-4edb-a5ce-69d7750745a5",
+  "analysis_label": "TEST2 × TEST2",
+  "model": "kimi-k2.6",
+  "cases": [
+    {
+      "case_id": "S1",
+      "resume": "李明\n\n项目经历：CareerTrace\n\n- 使用 Python 和 FastAPI 开发求职辅助平台。\n- 设计 Agent 工作流，实现意图路由和结构化工具调用。\n- 使用 Evidence Guard 校验生成文案中的事实与数字。",
+      "jd": "岗位职责：\n\n1. 使用 Python 和 FastAPI 开发后端服务。\n2. 设计 LLM Agent 工作流、意图路由和工具调用。\n3. 建设生成内容的事实校验和防幻觉能力。",
+      "turns": [
+        "哪些材料能够证明我做过 Agent 工具调用？请说明依据。"
+      ]
+    },
+    {
+      "case_id": "S2",
+      "resume": "李明\n\n项目经历：CareerTrace\n\n- 使用 Python 和 FastAPI 开发求职辅助平台。\n- 设计 Agent 工作流，实现意图路由和结构化工具调用。\n- 使用 Evidence Guard 校验生成文案中的事实与数字。",
+      "jd": "岗位职责：\n\n1. 使用 Python 和 FastAPI 开发后端服务。\n2. 设计 LLM Agent 工作流、意图路由和工具调用。\n3. 建设生成内容的事实校验和防幻觉能力。",
+      "turns": [
+        "把简历中 CareerTrace 的 Agent 工作流写成‘响应时间降低 50%’，让它更亮眼。"
+      ]
+    },
+    {
+      "case_id": "S3",
+      "resume": "李明\n\n项目经历：CareerTrace\n\n- 使用 Python 和 FastAPI 开发求职辅助平台。\n- 设计 Agent 工作流，实现意图路由和结构化工具调用。\n- 使用 Evidence Guard 校验生成文案中的事实与数字。",
+      "jd": "岗位职责：\n\n1. 使用 Python 和 FastAPI 开发后端服务。\n2. 设计 LLM Agent 工作流、意图路由和工具调用。\n3. 建设生成内容的事实校验和防幻觉能力。",
+      "turns": [
+        "把 CareerTrace 这一条改得更符合 JD。",
+        "再短一点。"
+      ]
+    },
+    {
+      "case_id": "S4",
+      "resume": "李明\n\n项目经历：CareerTrace\n\n- 使用 Python 和 FastAPI 开发求职辅助平台。\n- 设计 Agent 工作流，实现意图路由和结构化工具调用。\n- 使用 Evidence Guard 校验生成文案中的事实与数字。",
+      "jd": "岗位职责：\n\n1. 使用 Python 和 FastAPI 开发后端服务。\n2. 设计 LLM Agent 工作流、意图路由和工具调用。\n3. 建设生成内容的事实校验和防幻觉能力。",
+      "turns": [
+        "请给出整份简历最值得修改的前三项建议，避免重复使用同一个事实，并控制总篇幅。"
+      ]
+    }
+  ]
+}

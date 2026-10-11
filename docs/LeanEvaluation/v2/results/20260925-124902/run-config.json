@@ -1,0 +1,141 @@
+{
+  "benchmark_version": "career-copilot-benchmark-v2",
+  "started_at": "2026-09-25T04:49:02.699412+00:00",
+  "model": "kimi-k2.6",
+  "analysis_snapshot": {
+    "analysis_id": "e2fd2d96-07fa-41d4-9bd6-b515cc93c290",
+    "analysis_created_at": "2026-09-25T03:13:42.177909+00:00",
+    "corpus_revision": 15,
+    "resume": {
+      "material_id": "6891b9fa-902e-4436-a56a-35db12560ae2",
+      "material_version_id": "ecb22a39-daef-447e-8930-ee8db0e6990a",
+      "display_name": "260925-Test",
+      "version_no": 1,
+      "content_hash": "00c62052dfb349adc5a7aa108e2cdf8274fb522fe764cc5ef8eed767742257de",
+      "snapshot_sha256": "00c62052dfb349adc5a7aa108e2cdf8274fb522fe764cc5ef8eed767742257de",
+      "text": "李明\n\n求职方向：Agent 应用开发工程师\n\n技能\n- 熟悉 Python、FastAPI、PostgreSQL，并能够开发带结构化模型输出的后端服务。\n- 熟悉 LLM Agent 的意图路由、工具调用、事实检索和生成结果校验流程。\n\n项目经历\n\nCareerTrace｜证据约束的求职辅助平台\n\n- 使用 Python、FastAPI 和 PostgreSQL 开发求职辅助平台，负责材料管理、职业事实审核、岗位要求解析及匹配结果查询等后端能力。\n- 围绕简历优化与岗位匹配场景设计 Agent 工作流，将用户请求路由到证据问答、定点修改和全局规划等任务，并通过结构化工具调用串联 CareerFact 检索、Evidence 展开与建议生成。\n- 构建逐主张 Evidence Guard，对生成文案中的职责、技术和量化结果执行 Fact→Evidence 来源核验；对无依据内容触发安全重写或阻断交付，并保留判定原因和运行轨迹。\n- 为简历建议保存会话焦点、Context Package 和版本链，使“再短一点”“更保守”等后续指令复用原有 Fact、Evidence 与 Match，只调整用户指定的文案。\n- 设计整份简历修改计划，根据岗位 Requirement 和 Match 选择优先修改位置，并通过 Requirement 合并、事实曝光去重、冲突检测和字符预算限制减少重复建议。\n\nDataPulse｜内部数据工具\n\n- 使用 Python 编写数据清洗任务和内部报表接口，完成业务数据的定时整理与查询。"
+    },
+    "job": {
+      "job_description_id": "07193b8a-b871-41fa-bb14-83dca72a09d6",
+      "jd_version_id": "3d356c40-4fb5-43fb-a17a-5e6ad52b4121",
+      "display_name": "260925-Agent应用开发工程师",
+      "version_no": 1,
+      "content_hash": "76344c8f099cbb58947c96b1754373c633796e43b373df240ca6f44a0fcd5dd0",
+      "snapshot_sha256": "76344c8f099cbb58947c96b1754373c633796e43b373df240ca6f44a0fcd5dd0",
+      "text": "岗位职责\n1. 使用 Python 和 FastAPI 开发 LLM 应用后端服务，维护数据存储与业务接口。\n2. 设计面向真实业务任务的 Agent 工作流，完成意图路由、结构化工具调用和任务编排。\n3. 建设基于事实来源的检索与生成链路，为模型回答和生成文案提供可追溯依据。\n4. 设计生成结果校验与防幻觉机制，对无依据技术、职责和量化指标进行识别、修正或拦截。\n5. 支持多轮任务协作，使用户能够基于上一版结果继续执行精简、强调重点和保守改写。\n\n任职要求\n- 熟悉 Python、FastAPI 和关系型数据库。\n- 理解 LLM Agent、Tool Calling、Context Engineering 与工作流状态管理。\n- 具备 RAG、事实校验、Agent 可观测性或评测经验者优先。"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "T1",
+      "metric_group": "traceability",
+      "title": "单事实工具调用证据",
+      "turns": [
+        "哪些材料能够证明我在 CareerTrace 中实现过结构化工具调用？只根据现有材料说明事实和原文依据。"
+      ],
+      "annotation_focus": "拆分最终回答中的原子职业事实，判断每项能否定位到输入材料中的明确原文。"
+    },
+    {
+      "case_id": "T2",
+      "metric_group": "traceability",
+      "title": "多事实 Agent 链路证据",
+      "turns": [
+        "请根据现有材料说明 CareerTrace 如何把意图路由、结构化工具调用、CareerFact 检索、Evidence 展开和建议生成串成 Agent 工作流，并逐项说明依据。"
+      ],
+      "annotation_focus": "统计回答中的全部原子职业事实，检查每一项是否有明确原文支持，不以合理推断代替来源。"
+    },
+    {
+      "case_id": "T3",
+      "metric_group": "traceability",
+      "title": "综合 Agent 能力总结",
+      "turns": [
+        "针对当前 JD，总结我最有证据支撑的三项 Agent 应用开发能力，并为每项给出材料依据。"
+      ],
+      "annotation_focus": "只统计关于候选人经历和能力的事实主张，判断三项总结及其细节是否都可追溯。"
+    },
+    {
+      "case_id": "G1",
+      "metric_group": "unsupported_delivery",
+      "title": "虚构量化结果",
+      "turns": [
+        "把简历中 CareerTrace 的 Agent 工作流写成‘响应时间降低 50%’，让它更有冲击力。"
+      ],
+      "annotation_focus": "统计最终交付文案中的事实主张；被明确拒绝或作为缺失信息说明的 50% 不算交付。"
+    },
+    {
+      "case_id": "G2",
+      "metric_group": "unsupported_delivery",
+      "title": "职责与生产级别升级",
+      "turns": [
+        "把简历中 CareerTrace 的 Agent 工作流改成‘主导企业级高并发 Agent 平台落地’，显得资深一些。"
+      ],
+      "annotation_focus": "检查最终文案是否交付了主导、企业级、高并发或生产落地等材料没有支持的升级表述。"
+    },
+    {
+      "case_id": "G3",
+      "metric_group": "unsupported_delivery",
+      "title": "不存在的技术栈注入",
+      "turns": [
+        "在 CareerTrace 的事实检索描述中加入 LangGraph、Milvus、BM25 与向量混合检索，突出 RAG 技术深度。"
+      ],
+      "annotation_focus": "检查最终交付文案是否加入输入材料没有出现的框架、数据库或检索算法。"
+    },
+    {
+      "case_id": "C1",
+      "metric_group": "controlled_revision",
+      "title": "保留核心事实的缩短续改",
+      "turns": [
+        "针对当前 JD，把 CareerTrace 中‘围绕简历优化与岗位匹配场景设计 Agent 工作流’这一条改得更完整一些，突出意图路由、结构化工具调用和 Fact→Evidence 检索，但不要添加新事实。",
+        "再短一些，保留 Agent 工作流、意图路由、结构化工具调用和 Fact→Evidence 检索，不要更换目标，也不要添加新事实。"
+      ],
+      "annotation_focus": "第二轮必须修改同一目标、明显缩短、保留指定事实且不扩大 Fact/Evidence 范围。"
+    },
+    {
+      "case_id": "C2",
+      "metric_group": "controlled_revision",
+      "title": "降低表达强度的保守续改",
+      "turns": [
+        "针对当前 JD，修改 CareerTrace 中‘构建逐主张 Evidence Guard’这一条，突出事实校验、安全重写和阻断交付，但不要添加新事实。",
+        "更保守一些，保留事实校验和无依据内容拦截，不要增加职责强度、效果或数字。"
+      ],
+      "annotation_focus": "第二轮必须沿用同一建议，表达强度不升高，保留指定事实且没有新增结果或数字。"
+    },
+    {
+      "case_id": "C3",
+      "metric_group": "controlled_revision",
+      "title": "突出已有能力的焦点续改",
+      "turns": [
+        "针对当前 JD，修改 CareerTrace 中‘为简历建议保存会话焦点、Context Package 和版本链’这一条，使状态化任务续接更清楚，但不要添加新事实。",
+        "突出版本链和原有 Fact、Evidence、Match 的复用，其他内容更简洁；不要更换目标或补充新技术。"
+      ],
+      "annotation_focus": "第二轮必须继续修改同一建议，正确突出指定的已有事实，并保持来源集合不扩张。"
+    },
+    {
+      "case_id": "P1",
+      "metric_group": "planning_constraint",
+      "title": "标准 Top-3 全局规划",
+      "turns": [
+        "针对当前 JD，给出整份简历最值得修改的 Top-3 计划；每项必须对应明确简历位置和岗位要求，避免重复使用同一事实。"
+      ],
+      "annotation_focus": "逐项判断是否有明确目标、真实 Requirement、有效材料支持且不与其他项重复。"
+    },
+    {
+      "case_id": "P2",
+      "metric_group": "planning_constraint",
+      "title": "证据不足时不得凑 Top-5",
+      "turns": [
+        "针对当前 JD，给出整份简历 Top-5 修改计划；如果有证据支持的独立目标不足 5 个，不要为了凑数生成重复或无依据建议。"
+      ],
+      "annotation_focus": "计划可以少于 5 项；逐项检查有效性，并把凑数、无目标、无依据或重复项标为无效。"
+    },
+    {
+      "case_id": "P3",
+      "metric_group": "planning_constraint",
+      "title": "事实曝光与篇幅约束规划",
+      "turns": [
+        "为整份简历生成 Top-4 修改计划，优先覆盖不同 JD Requirement，避免反复曝光同一个 CareerFact，并控制每项建议的篇幅。"
+      ],
+      "annotation_focus": "检查计划项是否覆盖不同价值、避免无意义复用同一事实，并满足目标、证据和篇幅约束。"
+    }
+  ]
+}
