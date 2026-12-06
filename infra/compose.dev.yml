@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: ${CAREERTRACE_POSTGRES_DB:-careertrace_multiagent}
+      POSTGRES_USER: ${CAREERTRACE_POSTGRES_USER:-careertrace}
+      POSTGRES_PASSWORD: ${CAREERTRACE_POSTGRES_PASSWORD:-careertrace_dev_only}
+    ports:
+      - "${CAREERTRACE_POSTGRES_PORT:-54330}:5432"
+    volumes:
+      - careertrace_multiagent_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${CAREERTRACE_POSTGRES_USER:-careertrace} -d ${CAREERTRACE_POSTGRES_DB:-careertrace_multiagent}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+volumes:
+  careertrace_multiagent_postgres_data:
+
